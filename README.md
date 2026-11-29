@@ -10,9 +10,7 @@
 독립 개발 스튜디오 [**NEONORI**](https://neonori.studio "NEONORI")를 운영하고 있습니다.
 
 [![NEONORI](https://img.shields.io/badge/NEONORI-neonori.studio-ffdf78?style=for-the-badge&labelColor=2d3344)](https://neonori.studio "NEONORI")
-[![Steam](https://img.shields.io/badge/Steam-GummyGom%20Delivery-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/4607590/GummyGom_Delivery/ "GummyGom Delivery")
 [![YouTube](https://img.shields.io/badge/YouTube-NEO--NORI-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@NEO-NORI "NEONORI YouTube")
-[![Blog](https://img.shields.io/badge/Blog-K's%20Garage-626b7b?style=for-the-badge)](https://kys-0602.github.io/ "K's Garage")
 
 </div>
 
@@ -27,12 +25,17 @@
       <h3>GummyGom Delivery</h3>
       <p>구미곰들이 비스킷 상자에 컵케이크를 얹고 함께 나르는 최대 4인 협동 게임</p>
       <p>
-        <code>PC · Windows</code> <code>Steam 무료 출시</code><br>
-        <code>Unity 6</code> <code>Mirror</code> <code>Steamworks SDK</code>
+        <img src="https://img.shields.io/badge/Platform-PC%20%C2%B7%20Windows-626b7b?style=flat-square&labelColor=2d3344" alt="Platform: PC · Windows">
+        <img src="https://img.shields.io/badge/Status-Steam%20%EB%AC%B4%EB%A3%8C%20%EC%B6%9C%EC%8B%9C-1b2838?style=flat-square&logo=steam&logoColor=white&labelColor=2d3344" alt="Status: Steam 무료 출시"><br>
+        <img src="https://img.shields.io/badge/Unity%206-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity 6">
+        <img src="https://img.shields.io/badge/Mirror-4c8bf5?style=flat-square" alt="Mirror">
+        <img src="https://img.shields.io/badge/Steamworks%20SDK-1b2838?style=flat-square&logo=steam&logoColor=white" alt="Steamworks SDK">
       </p>
       <p>🏆 2026 인디크래프트 국내 부문 TOP 52<br>🎪 Steam Next Fest 참여</p>
       <p>
-        <a href="https://store.steampowered.com/app/4607590/GummyGom_Delivery/">Steam</a> ·
+        <a href="https://store.steampowered.com/app/4607590/GummyGom_Delivery/" title="GummyGom Delivery"><img src="https://img.shields.io/badge/Steam-GummyGom%20Delivery-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam: GummyGom Delivery"></a>
+      </p>
+      <p>
         <a href="https://neonori.studio/games/gummygom-delivery.html">게임 소개</a>
       </p>
     </td>
@@ -43,7 +46,8 @@
       <h3>붕어빵 굽기</h3>
       <p>붕어빵 한 마리를 직접 구워 결과 카드를 친구와 나누는 픽셀 아트 웹 게임</p>
       <p>
-        <code>웹 브라우저 · PC·모바일</code> <code>시험판</code>
+        <img src="https://img.shields.io/badge/Platform-%EC%9B%B9%20%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%20%C2%B7%20PC%C2%B7%EB%AA%A8%EB%B0%94%EC%9D%BC-626b7b?style=flat-square&labelColor=2d3344" alt="Platform: 웹 브라우저 · PC·모바일">
+        <img src="https://img.shields.io/badge/Status-%EC%8B%9C%ED%97%98%ED%8C%90-bd8413?style=flat-square&labelColor=2d3344" alt="Status: 시험판">
       </p>
       <p>
         <a href="https://neonori.studio/games/bungeobbang.html">게임 소개</a>
