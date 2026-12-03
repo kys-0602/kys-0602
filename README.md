@@ -40,14 +40,18 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://neonori.studio/games/bungeobbang.html" title="붕어빵 굽기">
-        <img src="https://neonori.studio/assets/images/social-bungeobbang.jpg" alt="붕어빵 굽기: 포장마차 작업대 위의 붕어빵 틀">
+      <a href="https://neonori.studio/games/bungeobbang.html" title="붕어빵 포장마차">
+        <img src="https://neonori.studio/assets/images/social-bungeobbang.jpg" alt="붕어빵 포장마차: 포장마차 철판 위의 붕어빵과 종이봉투에서 얼굴을 내민 붕어빵">
       </a>
-      <h3>붕어빵 굽기</h3>
-      <p>붕어빵 한 마리를 직접 구워 결과 카드를 친구와 나누는 픽셀 아트 웹 게임</p>
+      <h3>붕어빵 포장마차</h3>
+      <p>붕어빵 한 마리를 직접 구워 결과 카드를 친구와 나누는 픽셀 아트 게임</p>
       <p>
-        <img src="https://img.shields.io/badge/Platform-%EC%9B%B9%20%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%20%C2%B7%20PC%C2%B7%EB%AA%A8%EB%B0%94%EC%9D%BC-626b7b?style=flat-square&labelColor=2d3344" alt="Platform: 웹 브라우저 · PC·모바일">
+        <img src="https://img.shields.io/badge/Platform-%EC%9B%B9%20%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%20%C2%B7%20Windows-626b7b?style=flat-square&labelColor=2d3344" alt="Platform: 웹 브라우저 · Windows">
         <img src="https://img.shields.io/badge/Status-%EC%8B%9C%ED%97%98%ED%8C%90-bd8413?style=flat-square&labelColor=2d3344" alt="Status: 시험판">
+      </p>
+      <p>
+        <a href="https://kys-0602.github.io/bungeobbang/" title="웹에서 붕어빵 포장마차 플레이"><img src="https://img.shields.io/badge/Web-%EC%8B%9C%ED%97%98%ED%8C%90%20%ED%94%8C%EB%A0%88%EC%9D%B4-bd8413?style=for-the-badge&labelColor=2d3344" alt="웹: 시험판 플레이"></a>
+        <a href="https://apps.microsoft.com/detail/9msqzswzprbn" title="Microsoft Store의 붕어빵 포장마차"><img src="https://img.shields.io/badge/Microsoft%20Store-%EB%B6%95%EC%96%B4%EB%B9%B5%20%ED%8F%AC%EC%9E%A5%EB%A7%88%EC%B0%A8-626b7b?style=for-the-badge&labelColor=2d3344" alt="Microsoft Store: 붕어빵 포장마차"></a>
       </p>
       <p>
         <a href="https://neonori.studio/games/bungeobbang.html">게임 소개</a>
