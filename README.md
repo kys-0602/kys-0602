@@ -64,6 +64,7 @@
 
 |기간|소속|역할|내용|
 |:-----|:-----|:-----|:-----|
+|2026.06<br>-2026.12|[SSAFY](https://www.ssafy.com/ksp/jsp/swp/swpMain.jsp "삼성청년SW·AI아카데미") 16기<br>서울캠퍼스|실습코치||
 |2026.06<br>-2026.12|[SSAFY](https://www.ssafy.com/ksp/jsp/swp/swpMain.jsp "삼성청년SW·AI아카데미") 15기<br>서울캠퍼스|실습코치|공통PJT 서울 7반<br>특화PJT 서울 6반 (메타버스 게임 도메인 관련 코치세션 진행)<br>자율PJT 서울 (창업희망 F1반 담당 · 서울/대전/광주)|
 |2025.07<br>-2026.06|[SSAFY](https://www.ssafy.com/ksp/jsp/swp/swpMain.jsp "삼성청년SW·AI아카데미") 14기<br>서울캠퍼스|교육생|Web & Java Track 전공자반 수료<br>2학기 서울 2반 반장 (자치회) 활동|
 
